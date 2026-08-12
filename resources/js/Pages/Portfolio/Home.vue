@@ -42,6 +42,7 @@ const metrics = [
         <div class="actions">
           <a class="btn btn-primary" href="#work">استكشف أعمالي ←</a>
           <a class="admin-btn" href="#contact">تحدث معي</a>
+          <Link class="btn btn-outline" href="/resume">السيرة الذاتية</Link>
         </div>
       </div>
       <div class="visual">
@@ -165,7 +166,7 @@ const metrics = [
       <span class="kicker">هل لديك فكرة؟</span>
       <h2>لنبنِ شيئًا يستحق أن يُستخدم.</h2>
       <p>أرحب بمشاريع تطوير المواقع وتحليل الأنظمة والتعاون التقني.</p>
-      <a class="btn btn-blue" href="mailto:hello@example.com">ابدأ المحادثة ←</a>
+      <a class="btn btn-blue" href="https://wa.me/967781984707?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D9%86%D9%83%20%D9%85%D8%B2%D9%8A%D8%AF%20%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A9%20%D9%88%D8%A7%D8%AC%D8%AF%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9" target="_blank" rel="noopener noreferrer">ابدأ المحادثة ←</a>
     </section>
   </main>
   <footer class="footer shell"><span>© 2026 أنس محمد قائد عقلان</span><span>مطور بعناية في اليمن</span></footer>

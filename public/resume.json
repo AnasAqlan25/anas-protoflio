@@ -1,0 +1,405 @@
+{
+    "id": 2,
+    "title": "سيرة أنس",
+    "published": true,
+    "content": [
+        {
+            "id": 1,
+            "title": "البيانات الشخصية",
+            "fields": [],
+            "templateFields": [
+                {
+                    "id": 11,
+                    "label": "الاسم",
+                    "name": "name",
+                    "type": "text",
+                    "details": null,
+                    "value": "أنس محمد قائد عقلان",
+                    "multiple": false
+                },
+                {
+                    "id": 12,
+                    "label": "الهاتف",
+                    "name": "phone",
+                    "type": "text",
+                    "details": null,
+                    "value": "+967781984707"
+                },
+                {
+                    "id": 13,
+                    "label": "البريد",
+                    "name": "email",
+                    "type": "text",
+                    "details": null,
+                    "value": "anasaqlan2027@gmail.com"
+                }
+            ],
+            "items": [
+                {
+                    "id": 1786564050565,
+                    "fields": [
+                        {
+                            "id": 1786564051009,
+                            "label": "الاسم",
+                            "name": "name",
+                            "type": "text",
+                            "details": null,
+                            "value": "أنس محمد قائد عقلان",
+                            "multiple": false
+                        },
+                        {
+                            "id": 1786564051033,
+                            "label": "الهاتف",
+                            "name": "phone",
+                            "type": "text",
+                            "details": null,
+                            "value": "+967781984707"
+                        },
+                        {
+                            "id": 1786564050690,
+                            "label": "البريد",
+                            "name": "email",
+                            "type": "text",
+                            "details": null,
+                            "value": "anasaqlan2027@gmail.com"
+                        }
+                    ]
+                },
+                {
+                    "id": 1786564389333,
+                    "fields": [
+                        {
+                            "id": 1786564389363,
+                            "label": "تاريخ الميلاد",
+                            "name": "name",
+                            "type": "date",
+                            "details": null,
+                            "value": "17\/4\/1997",
+                            "multiple": false
+                        },
+                        {
+                            "id": 1786564389608,
+                            "label": "الحالة الاجتماعية",
+                            "name": "phone",
+                            "type": "text",
+                            "details": null,
+                            "value": "متزوج"
+                        },
+                        {
+                            "id": 1786564389802,
+                            "label": null,
+                            "name": "email",
+                            "type": "text",
+                            "details": null,
+                            "value": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "الدراسات الجامعية",
+            "fields": [],
+            "templateFields": [
+                {
+                    "id": "6a7cc381d5368",
+                    "label": "اسم التخصص",
+                    "name": "specialization",
+                    "type": "text",
+                    "details": null,
+                    "value": null
+                },
+                {
+                    "id": "6a7cc381d536d",
+                    "label": "اسم الجامعة",
+                    "name": "institution",
+                    "type": "text",
+                    "details": null,
+                    "value": null
+                },
+                {
+                    "id": "6a7cc381d536e",
+                    "label": "التاريخ",
+                    "name": "study_date",
+                    "type": "date",
+                    "details": null,
+                    "value": null
+                }
+            ],
+            "items": [
+                {
+                    "id": "6a7cc381d5370",
+                    "fields": [
+                        {
+                            "id": "6a7cc381d5373",
+                            "label": "اسم التخصص",
+                            "name": "specialization",
+                            "type": "textarea",
+                            "details": null,
+                            "value": "Bachalor of Computer Applicationi"
+                        },
+                        {
+                            "id": "6a7cc381d5375",
+                            "label": "اسم الجامعة",
+                            "name": "institution",
+                            "type": "text",
+                            "details": null,
+                            "value": "Mysore University"
+                        },
+                        {
+                            "id": "6a7cc381d5376",
+                            "label": "التاريخ",
+                            "name": "study_date",
+                            "type": "date",
+                            "details": null,
+                            "value": "2016 - 2019"
+                        }
+                    ]
+                },
+                {
+                    "id": 1786564672061,
+                    "fields": [
+                        {
+                            "id": 1786564672666,
+                            "label": "اسم التخصص",
+                            "name": "specialization",
+                            "type": "text",
+                            "details": null,
+                            "value": "Computer Science"
+                        },
+                        {
+                            "id": 1786564672464,
+                            "label": "اسم الجامعة",
+                            "name": "institution",
+                            "type": "text",
+                            "details": null,
+                            "value": "Mysore University"
+                        },
+                        {
+                            "id": 1786564672314,
+                            "label": "التاريخ",
+                            "name": "study_date",
+                            "type": "date",
+                            "details": null,
+                            "value": "2019 - 2021"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "الخبرات",
+            "fields": [
+                {
+                    "id": "6a7cd37bec321",
+                    "label": "بيئة العمل",
+                    "name": "environment",
+                    "type": "text",
+                    "details": null,
+                    "value": null
+                },
+                {
+                    "id": "6a7cd37bec327",
+                    "label": "المدة الزمنية",
+                    "name": "duration",
+                    "type": "text",
+                    "details": null,
+                    "value": null
+                }
+            ],
+            "templateFields": [
+                {
+                    "id": 31,
+                    "label": "Full Stack Web Development",
+                    "name": "مطور مواقع ويب الامامية والخلفية",
+                    "type": "textarea",
+                    "details": "اعمل على اللغات التالية  HTML -  CSS - JS - React - Vue - PHP -MYSQL - LARAVEL",
+                    "value": "عملت على تطوير منصات تعليمية باستخدام Laravel وVue.js"
+                },
+                {
+                    "id": "6a7cd37bec321",
+                    "label": "بيئة العمل",
+                    "name": "environment",
+                    "type": "text",
+                    "details": null,
+                    "value": null
+                },
+                {
+                    "id": "6a7cd37bec327",
+                    "label": "المدة الزمنية",
+                    "name": "duration",
+                    "type": "text",
+                    "details": null,
+                    "value": null
+                }
+            ],
+            "items": [
+                {
+                    "id": 1786565039052,
+                    "fields": [
+                        {
+                            "id": 1786565039227,
+                            "label": "Full Stack Web Development",
+                            "name": "مطور مواقع ويب الامامية والخلفية",
+                            "type": "textarea",
+                            "details": "اعمل على اللغات التالية  HTML -  CSS - JS - React - Vue - PHP -MYSQL - LARAVEL",
+                            "value": "عملت على تطوير منصات تعليمية باستخدام Laravel وVue.js"
+                        },
+                        {
+                            "id": "6a7cd37bec335",
+                            "label": "بيئة العمل",
+                            "name": "environment",
+                            "type": "text",
+                            "details": null,
+                            "value": "FreeLancer"
+                        },
+                        {
+                            "id": "6a7cd37bec33a",
+                            "label": "المدة الزمنية",
+                            "name": "duration",
+                            "type": "text",
+                            "details": null,
+                            "value": "2023 - current"
+                        }
+                    ]
+                },
+                {
+                    "id": 1786565045380,
+                    "fields": [
+                        {
+                            "id": 1786565046345,
+                            "label": "تحليل انظمة",
+                            "name": "Business Requirement Documentation",
+                            "type": "textarea",
+                            "details": "اعمل على تجميع المتطلبات وتحليلها الى وثيقة رسمية لفريق التطوير Business Requirement Documentation",
+                            "value": null,
+                            "multiple": false
+                        },
+                        {
+                            "id": "6a7cd37bec33d",
+                            "label": "بيئة العمل",
+                            "name": "environment",
+                            "type": "text",
+                            "details": null,
+                            "value": "بنك الكريمي الاسلامي"
+                        },
+                        {
+                            "id": "6a7cd37bec33f",
+                            "label": "المدة الزمنية",
+                            "name": "duration",
+                            "type": "date",
+                            "details": null,
+                            "value": "2025 - current"
+                        }
+                    ]
+                },
+                {
+                    "id": 1786565652065,
+                    "fields": [
+                        {
+                            "id": 1786565653054,
+                            "label": "programming Language Trainer",
+                            "name": "Trainer",
+                            "type": "textarea",
+                            "details": "محاضر ومدرب لغات برمجية",
+                            "value": "مدرب لغات برمجية"
+                        },
+                        {
+                            "id": 1786565652905,
+                            "label": "بيئة العمل",
+                            "name": "environment",
+                            "type": "text",
+                            "details": "جامعة تعز",
+                            "value": "Taiz University"
+                        },
+                        {
+                            "id": 1786565652788,
+                            "label": "المدة الزمنية",
+                            "name": "duration",
+                            "type": "text",
+                            "details": null,
+                            "value": "2023 - current"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "الهوايات",
+            "fields": [],
+            "templateFields": [
+                {
+                    "id": 41,
+                    "label": "الهوايات",
+                    "name": "hobbies",
+                    "type": "textarea",
+                    "details": null,
+                    "value": "كرة قدم"
+                }
+            ],
+            "items": [
+                {
+                    "id": 1786565827478,
+                    "fields": [
+                        {
+                            "id": 1786565828277,
+                            "label": "الهوايات",
+                            "name": "hobbies",
+                            "type": "textarea",
+                            "details": null,
+                            "value": "كرة قدم"
+                        }
+                    ]
+                },
+                {
+                    "id": 1786565833044,
+                    "fields": [
+                        {
+                            "id": 1786565833454,
+                            "label": "الهوايات",
+                            "name": "hobbies",
+                            "type": "textarea",
+                            "details": null,
+                            "value": "التصوير الفوتوغرافي"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "الانشطة التدريبية",
+            "fields": [
+                {
+                    "id": 51,
+                    "label": "مسار القيادة العالمية",
+                    "name": "المركز السويدي",
+                    "type": "textarea",
+                    "details": null,
+                    "value": "تدريب لمدة ستة اسابيع في البرنامج العالمي الخاص بمسار القيادة العالمية"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "المراجع",
+            "fields": [
+                {
+                    "id": 61,
+                    "label": null,
+                    "name": null,
+                    "type": "text",
+                    "details": null,
+                    "value": null
+                }
+            ]
+        }
+    ],
+    "profile_image": null,
+    "resume_pdf": null,
+    "created_at": "2026-08-12T18:31:52.000000Z",
+    "updated_at": "2026-08-12T20:18:39.000000Z"
+}

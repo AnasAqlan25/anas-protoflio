@@ -10,6 +10,9 @@ const navItems = [
   { label: 'الرئيسية', href: '/admin', active: true },
   { label: 'المشاريع', href: '/admin/projects' },
   { label: 'إضافة مشروع', href: '/admin/projects/create' },
+  { label: 'اعدادات السيرة', href: '/admin/resume-templates' },
+  { label: 'ادخال البيانات', href: '/admin/resume-entries' },
+  { label: 'السيرة الذاتية (محرر قديم)', href: '/admin/resume' },
   { label: 'الموقع', href: '/' },
 ];
 </script>
@@ -48,6 +51,8 @@ const navItems = [
         <div class="row-actions">
           <Link class="admin-btn" href="/">عرض الموقع</Link>
           <Link class="btn btn-blue" href="/admin/projects/create">+ مشروع جديد</Link>
+          <Link class="btn" href="/admin/resume-templates">اعدادات السيرة</Link>
+          <Link class="btn" href="/admin/resume-entries">ادخال البيانات</Link>
         </div>
       </header>
 
